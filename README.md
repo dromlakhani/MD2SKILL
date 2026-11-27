@@ -9,7 +9,7 @@
 An open-source library of clinical decision support skills built from published medical guidelines. Each skill is a structured, step-by-step prompt that turns any AI assistant into a bedside clinical tool.
 
 <p align="center">
-  <strong>910 skills</strong> · <strong>11 specialties</strong> · grounded in published guidelines · MIT licensed
+  <strong>915 skills</strong> · <strong>11 specialties</strong> · grounded in published guidelines · MIT licensed
 </p>
 
 ---
@@ -118,7 +118,7 @@ Use this when native Skills aren't available on your account, or for a single al
 
 ## Skills Library
 
-910 skills across 11 specialties. The tables below show coverage by sub-specialty — click any folder link to browse the skills inside.
+915 skills across 11 specialties. The tables below show coverage by sub-specialty — click any folder link to browse the skills inside.
 
 ### 🩺 Endocrinology — 842 skills
 
@@ -149,14 +149,14 @@ Use this when native Skills aren't available on your account, or for a single al
 | [Pancreatic Exocrine Insufficiency](skills/endocrinology/pancreatic-exocrine-insufficiency/) | 2 | Diabetes therapy adjustment when starting PERT, PERT start & titration in diabetes (Indian expert consensus 2026) |
 | [Type 1 Diabetes](skills/endocrinology/t1d/) | 4 | Islet autoantibody screening & confirmation, staging classifier (At Risk → Stage 4), progression risk & monitoring frequency, teplizumab eligibility & 14-day course (Hussain et al 2026, IDF Europe consensus) |
 
-### 🧒 Pediatric Endocrinology — 27 skills
+### 🧒 Pediatric Endocrinology — 31 skills
 
 | Sub-specialty | Skills | Scope |
 |---|---:|---|
 | [Pediatric Obesity](skills/pediatric-endocrinology/pediatric-obesity/) | 6 | Cross-listed with endocrinology — CMAJ 2025 full set |
 | [Congenital Adrenal Hyperplasia (CAH)](skills/pediatric-endocrinology/cah/) | 4 | Newborn screening 17-OHP interpretation, newborn subtype differentiator, infant hydrocortisone dosing, adrenal crisis protocol |
 | [Growth & GH Therapy](skills/pediatric-endocrinology/growth/) | 8 | ES 2022 GH treatment in children with cancer history — contraindications (TKI, spinal RT), oncologist consultation, treatment offer & regimen, short stature screening, sitting height |
-| [Growth Hormone (extended)](skills/pediatric-endocrinology/growth-hormone/) | 6 | Extended GH therapy skills — additional indications, monitoring protocols, and dose adjustment guidance |
+| [Growth Hormone (extended)](skills/pediatric-endocrinology/growth-hormone/) | 10 | Genryzon (somatrogon) prescribing & IGF-1 titration, discontinuation; safety monitoring (SCFE, intracranial hypertension, glucose, pancreatitis); end-to-end paediatric GH therapy guide (daily vs weekly, dose calculator, IGF-1-based titration, pubertal dosing, transition) |
 | [Puberty Disorders](skills/pediatric-endocrinology/puberty/) | 3 | Central precocious puberty — screening indication, treatment approach, hormone testing |
 
 ### 👶 Pediatric Medicine — 6 skills
@@ -198,11 +198,11 @@ Use this when native Skills aren't available on your account, or for a single al
 |---|---:|---|
 | [Diabetic Foot](skills/infectious-disease/diabetic-foot/) | 2 | IWGDF/IDSA 2023 — severity classifier, empiric antibiotic selector |
 
-### 🫀 Cardiology — 14 skills
+### 🫀 Cardiology — 15 skills
 
 | Sub-specialty | Skills | Scope |
 |---|---:|---|
-| [Hypertension](skills/cardiology/hypertension/) | 7 | ISH 2026 — diagnosis & BP measurement, treatment drug strategy, children, resistant & secondary, emergency, pregnancy, risk assessment & workup |
+| [Hypertension](skills/cardiology/hypertension/) | 8 | ISH 2026 — diagnosis & BP measurement, treatment drug strategy, children, resistant & secondary, emergency, pregnancy, risk assessment & workup; esaxerenone prescribing guide (non-steroidal MR blocker for resistant HTN / CKD albuminuria) |
 | [Lipidology](skills/cardiology/lipidology/) | 6 | ASCVD risk calculator, LDL treatment goals, CPR dyslipidemia framework, CAC scoring indication, Lp(a) screening & cascade, Bemdec prescribing guide |
 | [Inherited CVD Genetics](skills/cardiology/inherited-cvd-genetics/) | 1 | Genetic testing order checklist for inherited cardiovascular disease (JCS/JCC/JSPCCS 2024) |
 
@@ -241,7 +241,7 @@ MD2SKILL/
 │   └── chatgpt-master-system-prompt.md              ← Multi-skill GPT master prompt with citation rules
 └── skills/
     ├── cardiology/
-    │   ├── hypertension/                            (7)
+    │   ├── hypertension/                            (8)
     │   ├── inherited-cvd-genetics/                  (1)
     │   └── lipidology/                              (6)
     ├── endocrinology/
@@ -283,7 +283,7 @@ MD2SKILL/
     ├── pediatric-endocrinology/
     │   ├── cah/                                     (4)
     │   ├── growth/                                  (8)
-    │   ├── growth-hormone/                          (6)
+    │   ├── growth-hormone/                          (10)
     │   ├── pediatric-obesity/                       (6)
     │   └── puberty/                                 (3)
     ├── pediatric-medicine/                          (6)
