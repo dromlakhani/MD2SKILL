@@ -9,7 +9,7 @@
 An open-source library of clinical decision support skills built from published medical guidelines. Each skill is a structured, step-by-step prompt that turns any AI assistant into a bedside clinical tool.
 
 <p align="center">
-  <strong>915 skills</strong> · <strong>11 specialties</strong> · grounded in published guidelines · MIT licensed
+  <strong>916 skills</strong> · <strong>11 specialties</strong> · grounded in published guidelines · MIT licensed
 </p>
 
 ---
@@ -118,7 +118,7 @@ Use this when native Skills aren't available on your account, or for a single al
 
 ## Skills Library
 
-915 skills across 11 specialties. The tables below show coverage by sub-specialty — click any folder link to browse the skills inside.
+916 skills across 11 specialties. The tables below show coverage by sub-specialty — click any folder link to browse the skills inside.
 
 ### 🩺 Endocrinology — 842 skills
 
@@ -213,11 +213,11 @@ Use this when native Skills aren't available on your account, or for a single al
 | [NHS Genomic Test Directory](skills/genetics/nhs-genomic-test-finder/) | 1 | Lookup of R-codes, gene panels & commissioning categories across 457 rare-disease indications (NHS England v9.0, April 2026) |
 | [Cancer Predisposition](skills/genetics/cancer-predisposition/) | 1 | WB-MRI surveillance plan selection for cancer predisposition syndromes (Summers et al. 2021) |
 
-### 🚽 Urology — 1 skill
+### 🚽 Urology — 2 skills
 
 | Folder | Skills | Scope |
 |---|---:|---|
-| [Overactive Bladder](skills/urology/) | 1 | Mirago (mirabegron) prescribing guide |
+| [Urology](skills/urology/) | 2 | Mirago (mirabegron) prescribing guide; premature ejaculation diagnosis & treatment (EAU 2026 — dapoxetine, off-label SSRIs, PDE5i) |
 
 ---
 
@@ -240,6 +240,8 @@ MD2SKILL/
 │   ├── chatgpt-custom-gpt-setup.md                  ← How to use skills in ChatGPT
 │   └── chatgpt-master-system-prompt.md              ← Multi-skill GPT master prompt with citation rules
 └── skills/
+    ├── _inbox/
+    │   └── anc-visit-checklist/                     (1)  ← awaiting classification
     ├── cardiology/
     │   ├── hypertension/                            (8)
     │   ├── inherited-cvd-genetics/                  (1)
@@ -288,7 +290,7 @@ MD2SKILL/
     │   └── puberty/                                 (3)
     ├── pediatric-medicine/                          (6)
     ├── transplant-medicine/                         (2)
-    └── urology/                                     (1)
+    └── urology/                                     (2)
 ```
 
 Each skill folder:
