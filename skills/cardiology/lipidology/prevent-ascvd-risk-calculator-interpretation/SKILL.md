@@ -111,6 +111,15 @@ After obtaining the PREVENT-ASCVD category, move to:
 
 ---
 
+### Diabetes-specific note (ADA 2027)
+
+- ADA 2027 adopts PREVENT for people with diabetes: age **30–39** with PREVENT-ASCVD 10-year ≥3% **or** 30-year ≥10% (or a diabetes-specific risk enhancer) → moderate-intensity statin (Rec 10.20b); age **40–75** with 10-year ≥10% → high-intensity statin, LDL-C goal <70 mg/dL (Rec 10.21a). Age 40–75 without extra risk factors → at least moderate-intensity statin **regardless of PREVENT** (Rec 10.19).
+- Diabetes-specific risk enhancers that override a low score: T2D ≥10 y or T1D ≥20 y, albuminuria ≥30 mg/g, eGFR <60, retinopathy, neuropathy, ABI <0.9.
+- **PREVENT-HF** 10-year risk ≥5% in diabetes → consider BNP/NT-proBNP or hs-troponin to detect stage B heart failure (Rec 10.40) — see `diabetes-heart-failure-screening-ada-2027`.
+- Source: ADA Standards of Care in Diabetes—2027, Section 10 (doi:10.2337/dc27-S010).
+
+---
+
 ## Related MD2SKILL skills
 
 - `dyslipidemia-cpr-framework-2026` — the full Calculate / Classify / Personalize / Reclassify workflow

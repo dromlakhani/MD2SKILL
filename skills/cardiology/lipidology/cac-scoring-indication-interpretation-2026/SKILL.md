@@ -109,6 +109,15 @@ Use CAC scoring to reclassify primary-prevention patients when the PREVENT-ASCVD
 
 ---
 
+### Diabetes-specific note (ADA 2027)
+
+- **Rec 10.37:** in adults **40–75 y with type 2 diabetes, a CAC score of 0 does not support postponing LDL-lowering therapy** — do not use the "CAC 0 → defer" pathway in diabetes.
+- **Rec 10.38:** CAC >100 AU, ≥75th percentile, or moderate–severe incidental coronary calcium on non-gated CT → consider intensifying LLT and a lower LDL-C goal.
+- ADA does **not** recommend routine CAC screening in diabetes (risk stays elevated even with CAC 0), though measuring it from age 40 is reasonable for risk assessment. See `diabetes-lipid-management-ada-2027`.
+- Source: ADA Standards of Care in Diabetes—2027, Section 10 (doi:10.2337/dc27-S010).
+
+---
+
 ## Related MD2SKILL skills
 
 - `prevent-ascvd-risk-calculator-interpretation` — the Step-1 risk calculation that defines the CAC indication

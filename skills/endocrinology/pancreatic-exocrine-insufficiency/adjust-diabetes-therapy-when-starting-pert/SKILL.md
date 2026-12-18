@@ -10,7 +10,7 @@ Purpose: before and after PERT is started in a patient with diabetes, plan gluco
 ## STEP 1. Gather baseline before the first dose
 - Record: diabetes type, current regimen (insulin type/doses, sulfonylurea or other secretagogue, other agents), recent HbA1c, hypoglycaemia history, CGM or SMBG availability.
 - Record baseline HbA1c (the guideline asks for it at baseline).
-- Confirm PERT is actually indicated (FE-1 <200 ug/g, or borderline FE-1 100-200 with a suggestive clinical picture). If not, stop here and use the PEI diagnosis skill.
+- Confirm PERT is actually indicated (FE-1 <200 ug/g, or borderline FE-1 100-200 with a suggestive clinical picture). If not, stop here and use `start-and-titrate-pert-in-diabetes` (which covers who to test and how to confirm PEI).
 - Action: baseline documented, then proceed.
 
 ## STEP 2. Stratify the glycaemic risk of starting PERT

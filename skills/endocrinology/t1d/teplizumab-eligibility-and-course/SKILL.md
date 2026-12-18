@@ -18,11 +18,11 @@ Teplizumab is approved **only for Stage 2 T1D**. Verify:
 | **Autoantibodies** | **≥2 confirmed islet autoantibodies** (from GAD65, IAA, IA2, ZnT8), each positive on a second sample using 2 independent methods |
 | **Glycaemia** | **Dysglycaemia below ADA diagnostic thresholds** — Stage 2a (FPG 5.6–6.9 mmol/L / 100–124 mg/dL, or 2h OGTT 7.8–11.0 mmol/L / 140–198 mg/dL, or HbA1c 39–47 mmol/mol / 5.7–6.4%) or Stage 2b (as 2a PLUS CGM time >7.8 mmol/L / >140 mg/dL of >10%) |
 | **Symptoms** | **Asymptomatic** — no osmotic symptoms (polyuria, polydipsia, weight loss), no DKA presentation |
-| **Age** | Approved in ages 8 years and above (FDA). Local regulator may vary — check the label |
+| **Age** | Approved in ages 8 years and above (FDA). Local regulator may vary — check the label. *ADA 2027 cites US stage 2 approval from age ≥1 year — see ADA 2027 note* |
 
 **If the person is at Stage 1** (autoantibody positive but normoglycaemic) → **NOT eligible** at this time. Continue monitoring; retest glycaemia at each visit to detect progression to Stage 2.
 
-**If the person is at Stage 3** (already meets ADA diagnostic criteria for diabetes) → **NOT the approved indication** for teplizumab. At Stage 3, standard insulin therapy applies; the disease-modifying effect is smaller and outside the current approved label. Trials continue in Stage 3 with other agents (abatacept, ATG, golimumab, baricitinib, verapamil).
+**If the person is at Stage 3** (already meets ADA diagnostic criteria for diabetes) → **NOT the approved indication** for teplizumab. At Stage 3, standard insulin therapy applies; the disease-modifying effect is smaller and outside the current approved label. Trials continue in Stage 3 with other agents (abatacept, ATG, golimumab, baricitinib, verapamil). *Exception (ADA 2027): US accelerated approval now covers children 8–17 years within 8 weeks of a stage 3 diagnosis — see ADA 2027 note.*
 
 ---
 
@@ -30,7 +30,7 @@ Teplizumab is approved **only for Stage 2 T1D**. Verify:
 
 | Region | Status |
 |---|---|
-| **USA (FDA)** | Approved November 2022 for Stage 2 T1D in patients ≥8 years |
+| **USA (FDA)** | Approved November 2022 for Stage 2 T1D in patients ≥8 years; per ADA 2027, stage 2 approval now extends to age ≥1 year, plus accelerated approval (June 2026) for ages 8–17 within 8 weeks of stage 3 diagnosis |
 | **Canada (Health Canada)** | Approved |
 | **UK (MHRA)** | Approved |
 | **EU (EMA)** | Approved; accepted for FDA National Priority Voucher pilot program |
@@ -115,11 +115,26 @@ After the 14-day course:
 
 ---
 
+### ADA 2027 note
+
+Where the ADA Standards of Care in Diabetes—2027 differ from or add to the consensus above:
+
+- **Who to refer (Rec 2.8b, B):** people with multiple confirmed islet autoantibodies without overt diabetes should go to a specialised centre for metabolic staging, education and consideration of prevention trials or approved treatment such as teplizumab.
+- **Stage 2 (Rec 3.16, A — revised 2027):** consider teplizumab-mzwv to delay stage 3 in stage 2 T1D, delivered by appropriately trained staff. ADA states US approval for stage 2 covers **adults and children ≥1 year**; the single-arm PETITE-T1D study (n = 23, age <8 y) reported an estimated **89.6%** probability of not progressing to stage 3 at 1 year (interim).
+- **Other β-cell-preserving therapy (Rec 3.16, E — new):** consider if available. For people not eligible for, or without access to, teplizumab, ADA prefers **referral to a clinical trial**. Low-dose ATG, abatacept, rituximab, golimumab, baricitinib, azathioprine, cyclosporine and verapamil have randomised evidence only in **stage 3**; in stage 2 they are off-label with only small uncontrolled reports.
+- **New-onset stage 3 (Rec 14.26, B — new):** in children and adolescents, consider and encourage an evidence-based discussion of β-cell preservation. In **June 2026** the FDA granted accelerated approval of teplizumab for ages **8–17 years** diagnosed with stage 3 T1D **within the previous 8 weeks**, based on slower C-peptide decline (continued approval may depend on confirmatory benefit). Reported benefits include better C-peptide preservation, and in some studies lower insulin needs, lower A1C and less severe hypoglycaemia.
+- **Safety (Section 14):** lymphopenia and infusion reactions are common; teplizumab carries a **boxed warning for serious viral reactivation, including EBV and CMV**. Barriers: cost, coverage, the infusion-centre course, and clinician unfamiliarity.
+- **Stage 3 alternatives (Section 14):** low-dose ATG (shorter course, peripheral IV, much cheaper; risk of serum sickness, treatable with steroids) and verapamil (inexpensive generic, off-label) have supporting evidence; only teplizumab is FDA-approved.
+
+Source: ADA Standards of Care in Diabetes—2027, Section 2 (doi:10.2337/dc27-S002) Rec 2.8b; Section 3 (doi:10.2337/dc27-S003) Rec 3.16; Section 14 (doi:10.2337/dc27-S014) Rec 14.26.
+
+---
+
 ## Guardrails
 
 - **Teplizumab is a specialist infusion — not something to initiate outside a centre with disease-modifying-therapy infrastructure** for autoimmune diabetes. Refer to a T1D specialist / research centre if your unit lacks the infrastructure
 - **Do not offer teplizumab in Stage 1** — outside the approved indication, evidence is limited and the risk/benefit is unfavourable
-- **Do not offer teplizumab after Stage 3** — outside the approved indication, insulin is the standard
+- **Do not offer teplizumab after Stage 3** — outside the approved indication, insulin is the standard. *Exception: new-onset stage 3 (≤8 weeks) in ages 8–17 where the US accelerated approval applies — discuss per ADA Rec 14.26*
 - **A single unconfirmed autoantibody positive is NOT an indication** — verify with the mandatory two-sample two-method confirmation first (see `t1d-islet-autoantibody-screening-confirmation`)
 - **Screen for pre-existing infection carefully** — post-teplizumab lymphopaenia can reactivate latent viral infections. EBV in particular deserves attention
 - **Manage vaccine timing PROACTIVELY** — a child scheduled for live MMR / varicella boosters, or an adolescent scheduled for HPV, needs their schedule reviewed against the 8-weeks-before / 52-weeks-after live-vaccine rule. Missed windows delay the course or delay the vaccines

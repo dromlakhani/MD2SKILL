@@ -23,4 +23,9 @@ Avoid adding metformin solely to reduce insulin dose or gestational weight gain 
 ## Concrete Clinical Example
 A 32-year-old pregnant woman with type 2 diabetes on basal-bolus insulin reports persistent hyperglycemia despite dose titration; clinician considers adding metformin but, after discussing lack of benefit for LGA reduction versus potential SGA increase, decides against routine metformin addition and intensifies insulin regimen instead.
 
+### ADA 2027 note
+- **New Rec 15.20 (ADA 2027):** if metformin taken before pregnancy is continued into early pregnancy, **stop it by the end of the first trimester** (after organogenesis). Continuing it in early pregnancy is considered safe (no excess major malformations; minimal early placental transfer) and avoids an abrupt glycaemic deterioration while insulin is established.
+- Rec 15.19: metformin and glyburide should not be first-line in pregnancy (both cross the placenta; may not reach goals); insulin is preferred for T2D (Rec 15.16). ADA cites the insulin ± metformin RCTs in T2D: no difference in composite neonatal outcome, smaller birth weights, and in one trial a doubling of SGA — consistent with this skill.
+- Source: ADA Standards of Care in Diabetes—2027, Section 15, Recs 15.16, 15.19, 15.20 (doi:10.2337/dc27-S015).
+
 **Source:** Preexisting Diabetes and Pregnancy: An Endocrine Society and European Society of Endocrinology Joint Clinical Practice Guideline, Endocrine Society and European Society of Endocrinology, 2025, DOI: 10.1210/clinem/dgaf288

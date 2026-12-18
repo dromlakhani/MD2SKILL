@@ -149,6 +149,16 @@ Non-adherence affects 30–50% and is a leading cause of poor control.
 
 ---
 
+### ADA 2027 diabetes note
+
+- **Threshold/target:** ADA treats confirmed office BP **≥130/80** with drugs in diabetes (Rec 10.6) and sets **<130/80 if safely attainable**, encouraging **SBP <120** with high CV or kidney risk (Rec 10.4; CKD Rec 11.9) — stricter than the ISH ESSENTIAL tier.
+- **Two drugs from ≥140/90** (Rec 10.7, lowered in 2027 from ≥150/90) — now matches ISH. ADA lists ACEi/ARB, thiazide-like diuretic or DHP-CCB as first-line, with ACEi/ARB required for albuminuria or CAD.
+- **Resistant:** consider an MRA when above goal on three classes including a thiazide-type diuretic (Rec 10.12).
+- **eGFR fall:** ADA says **continue RAS blockade when eGFR falls ≤30%** without volume depletion (Rec 11.10c); check K+ 7–14 days after starting/changing a diuretic (Rec 10.10). See `diabetes-hypertension-management-ada-2027`.
+- Source: ADA Standards of Care in Diabetes—2027, Sections 10 and 11 (doi:10.2337/dc27-S010; doi:10.2337/dc27-S011).
+
+---
+
 ## Related MD2SKILL skills
 
 - `ish-htn-risk-assessment-workup` — risk decides timing

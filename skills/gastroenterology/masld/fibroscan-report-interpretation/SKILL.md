@@ -45,6 +45,16 @@ Other EASL-cited prognostic markers:
 - LSM **≥ 30.7 kPa** predicted liver-related events (HR ~10)
 - **LSM > 10 kPa with a rising trend** is an HCC risk factor (Table 8)
 
+### ADA 2027 note (people with T2D or prediabetes)
+
+ADA uses different VCTE action bands from EASL:
+- **<8 kPa:** low risk; retest every 2 years. **8.0–9.9 kPa:** may need MRE or ELF to exclude clinically significant fibrosis. **<10 kPa:** good negative predictive value for cirrhosis.
+- **8–20 kPa:** clinically significant fibrosis (F2–F3) — **pharmacotherapy indicated**; may be managed outside hepatology within an interprofessional team.
+- **>20 kPa, or >10 kPa with platelets <150,000/µL:** high cirrhosis risk → **refer to hepatology/GI**.
+- Who gets a scan: FIB-4 ≥1.3, or **≥1.0 in T2D with obesity** (Rec 4.23); ELF if VCTE unavailable.
+- On resmetirom or semaglutide for MASH: an **LSM fall ≥25% at 12 months** suggests response (Rec 4.29) — a stricter threshold than the ±20% trend in Step 6.
+- Source: ADA Standards of Care in Diabetes—2027, Section 4 (doi:10.2337/dc27-S004), Fig. 4.2, Recs 4.23, 4.24, 4.29. See `t2d-masld-mash-management-ada-2027`.
+
 ---
 
 ## Step 3 — Interpret CAP (steatosis grade)

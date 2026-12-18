@@ -131,6 +131,21 @@ When speaking with the person / family:
 
 ---
 
+### ADA 2027 note
+
+Where the ADA Standards of Care in Diabetes—2027 differ from or add to the schedule above:
+
+- **Default monitoring (Rec 3.2, E):** for presymptomatic (stage 1–2) T1D, ADA advises **A1C about every 6 months** and a **75-g OGTT (fasting + 2-h glucose) annually**, then tailoring frequency (and adding CGM metrics) to age, number and type of autoantibodies, and glycaemic trend. This is more frequent A1C than the 12-monthly Stage 1 HbA1c in the table above — use the ADA default unless a specialist plan says otherwise.
+- **Single confirmed IA-2A (Rec 2.9, B):** monitor **as for multiple autoantibodies** — IA-2A is an independent risk factor. Other single confirmed autoantibodies: repeat antibody testing every 6 months to 3 years depending on age (E), consistent with Step 4.
+- **Progression signals (Section 3):** younger seroconversion (especially <3 years), more autoantibodies and IA-2A positivity speed progression. A **≥10% relative A1C rise** performed comparably to OGTT 2-h glucose in TEDDY (AUC 0.88 vs 0.85) and was confirmed in TrialNet (HR 5.09) — supports the Step 4 trigger. CGM **>10% of time >140 mg/dL (>7.8 mmol/L)** carried ~80% 1-year risk of stage 3 in one paediatric cohort; it should prompt a confirmatory OGTT and DKA counselling, but OGTT remains the staging reference.
+- **Stage 1 risk:** ADA quotes ~44% 5-year risk of stage 3 overall (varies with antibody number, titre, specificity, age at seroconversion and genetics) — matches the table above.
+- **Lifestyle (observational only):** more moderate-to-vigorous activity (HR 0.92 per 10 min/day, TEDDY) and lower glycaemic-index/sugar intake (DAISY) were associated with slower progression; no intervention trial in stage 1–2 yet.
+- **Stage 2:** refer to a specialised centre (Rec 2.8b) and consider teplizumab (Rec 3.16; US approval from age ≥1 year) or a β-cell-preservation trial.
+
+Source: ADA Standards of Care in Diabetes—2027, Section 3 (doi:10.2337/dc27-S003) Recs 3.2, 3.16; Section 2 (doi:10.2337/dc27-S002) Recs 2.8b, 2.9.
+
+---
+
 ## Guardrails
 
 - **Do not use these risk numbers to withhold monitoring** — a 15% 5-year risk in an adult is still ~1 in 7 progressing over 5 years. Every antibody-positive person deserves a structured monitoring pathway

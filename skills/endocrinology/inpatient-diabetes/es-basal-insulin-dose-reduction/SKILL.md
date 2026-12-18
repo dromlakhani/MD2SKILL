@@ -23,6 +23,16 @@ Do not reduce basal insulin in patients with persistent hyperglycemia (>180 mg
 ## Concrete Clinical Example
 78‑year‑old woman with T2D weighing 70 kg takes glargine 45 U daily (0.64 U/kg/day). Admitted for hip surgery, expected NPO for 24 h then clear liquids. Basal heavy → rule in. Marked intake reduction → 20% reduction. New dose = 45 U × 0.8 = 36 U glargine daily. Order written, glucose checked q6h; after first day glucose 110‑150 mg/dL, dose maintained.
 
+### ADA 2027 note
+
+ADA Standards of Care 2027 (Section 16) adds a glucose-triggered layer to this weight-based rule:
+- **Rec 16.13 (revised 2027):** review and change the insulin plan whenever a glucose **<70 mg/dL (<3.9 mmol/L)** is documented, and **consider treatment changes when any glucose <100 mg/dL (<5.6 mmol/L)** is documented — even in someone not meeting the ≥0.6 U/kg/day basal-heavy criterion.
+- A **fasting glucose <100 mg/dL (<5.6 mmol/L)** predicts hypoglycaemia within the next 24 h and calls for a **basal dose adjustment**.
+- Non-critical inpatient goal is **100–180 mg/dL (5.6–10.0 mmol/L)**.
+- Peri-operative (MDI users): a **25% reduction** of the evening-before basal dose; or NPH to **one-half** and long-acting analogues to **75–80%** of the usual dose — individualise, as these cuts may not suit some people with type 1 diabetes.
+
+Source: ADA Standards of Care in Diabetes—2027, Section 16 (doi:10.2337/dc27-S016), Recs 16.5b, 16.13 and perioperative text.
+
 **Source:** Management of Hyperglycemia in Hospitalized Adult Patients in Non-Critical Care Settings: An Endocrine Society Clinical Practice Guideline, Endocrine Society, 2022, https://doi.org/10.1210/clinem/dgac278
 
 > **TODO:** consider adding scripts/calc.py for the es-basal-insulin-dose-reduction calculator

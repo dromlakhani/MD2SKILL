@@ -38,6 +38,31 @@ When a CareLink file is uploaded, read it carefully. Identify:
 
 > Adjust target to ≥50% TIR for elderly or high-risk patients.
 
+### ADA 2027 note (Section 6, Table 6.2; Recs 6.3, 6.4b–c)
+- **Goals unchanged** for most non-pregnant adults:
+  - TIR >70%
+  - TBR <70 mg/dL: <4%
+  - TBR <54 mg/dL: <1%
+  - TAR >180 mg/dL: <25%
+  - TAR >250 mg/dL: <5%
+  - CV ≤36% (some data favour <33% on insulin/SU)
+- **Older adults with complex or intermediate health:**
+  - TIR >50%
+  - TBR <70 mg/dL: <1%
+  - TAR >250 mg/dL: <10%
+  - TAR >180 mg/dL: <50%
+- **Valid data:** ≥14 days with ≥70% sensor wear.
+- **Time in tight range (TITR, 70–140 mg/dL / 3.9–7.8 mmol/L)** and time above tight range now appear as **secondary metrics**.
+  - No goal is established yet.
+  - Early data suggest **>50% TITR** is more achievable than >70%.
+  - Report TITR if the download shows it, but do not act on it alone.
+- **GMI as an A1C proxy (new Rec 6.3):** if A1C is unavailable (e.g. telehealth) or unreliable, GMI from **≥14 days** of CGM may stand in for A1C.
+  - Always read it **together with TIR and mean glucose**.
+  - Cross-check against A1C, fructosamine or glycated albumin where appropriate.
+  - There is no separate GMI goal; align it with the person's A1C goal.
+- **Pregnancy:** use the pregnancy-specific range **63–140 mg/dL (3.5–7.8 mmol/L)** (Rec 7.21), not the table above.
+- Source: ADA Standards of Care in Diabetes—2027, Section 6, doi:10.2337/dc27-S006; Section 7, doi:10.2337/dc27-S007.
+
 **Report findings:** State overall TIR, whether targets are met, and on which days control was best vs worst. Note day-to-day variability — consistent vs erratic patterns have different causes.
 
 ---
@@ -218,3 +243,4 @@ After working through Steps 1–6, present findings as:
 - Medtronic CareLink Pro Report Reference Guide
 - Petrovski G & Zivkovic M. "Five-step approach to interpreting Medtronic CareLink therapy management data." *Journal of Diabetes Science and Technology*, 2017. DOI: 10.1177/1932296817726553
 - International Consensus on Time in Range. *Diabetes Care* 2019;42:1593–1603
+- American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. *Diabetes Care* 2027;50(Suppl. 1):S144–S171. doi:10.2337/dc27-S006 (Recs 6.3, 6.4b–c; Table 6.2)

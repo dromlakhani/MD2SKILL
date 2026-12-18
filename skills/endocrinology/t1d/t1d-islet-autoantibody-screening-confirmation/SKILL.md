@@ -119,6 +119,26 @@ Three possible outcomes:
 
 ---
 
+### ADA 2027 note
+
+Where the ADA Standards of Care in Diabetes—2027 differ from or add to the consensus above:
+
+- **Who to screen (Rec 2.6, B):** ADA recommends offering autoantibody screening to people with a **family history of T1D or otherwise known elevated genetic risk** — narrower than the general-population approach above; ADA notes cost-effectiveness of population screening is not established.
+- **Panel (Rec 2.7, B):** IAA, GADA, IA-2A or ZnT8A — consistent with Step 2.
+- **Any positive result (Rec 2.8a, B):** evaluate straight away for stage 3 disease (A1C, urinalysis and/or plasma glucose) while confirmation is arranged.
+- **Single confirmed IA-2A (Rec 2.9, B):** manage like multiple autoantibodies. Other single confirmed antibodies: retest every 6 months to 3 years depending on age (E).
+- **Classifying diabetes that is already diagnosed in adults (Rec 2.10, E; revised Fig. 2.1):** this is the separate question flagged in the Guardrails. ADA's 2027 pathway:
+  1. Consider T1D if any of: age <35 y, BMI <25 kg/m² or unintentional weight loss, ketoacidosis or glucose >360 mg/dL (>20 mmol/L) at presentation, rapid progression to insulin, or uncertainty about type. No single feature should automatically trigger testing.
+  2. Test **GADA first**, then **IA-2A and ZnT8A** if needed and available. One strongly positive or ≥2 positive → T1D.
+  3. Negative or a single **low-titre** positive → **C-peptide** (random, with concurrent glucose, within 5 h of eating): <0.6 ng/mL (<200 pmol/L) supports T1D; 0.6–1.8 ng/mL (200–600 pmol/L) is indeterminate (also seen in lean/long-duration insulin-treated T2D and malnutrition-related diabetes); >1.8 ng/mL (>600 pmol/L) → T2D or, if <35 y with suggestive features, monogenic testing.
+  4. **Longitudinal C-peptide:** retest after >3 years' duration (earlier if clinically indicated), again at >5 years if still indeterminate, and whenever progression to insulin is rapid.
+  5. Do not measure C-peptide within 2 weeks of a hyperglycaemic emergency, within 12 h of severe hypoglycaemia, or in kidney failure; measure before stopping insulin.
+- **Stage 2 therapy:** ADA cites US teplizumab approval for stage 2 from age ≥1 year (Rec 3.16).
+
+Source: ADA Standards of Care in Diabetes—2027, Section 2 (doi:10.2337/dc27-S002) Recs 2.6–2.10, Fig. 2.1 (revised); Section 3 (doi:10.2337/dc27-S003) Rec 3.16.
+
+---
+
 ## Guardrails
 
 - **A single unconfirmed positive is not a diagnosis** — never communicate "your child has early T1D" on the basis of one positive screen. Wait for the second-sample + two-method confirmation

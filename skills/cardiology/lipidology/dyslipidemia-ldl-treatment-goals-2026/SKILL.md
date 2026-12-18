@@ -119,6 +119,16 @@ Preferred add-on sequence (adapted from Table 2 of the guideline):
 
 ---
 
+### Diabetes-specific note (ADA 2027)
+
+- ADA 2027 goals match this guideline: diabetes 40–75 without extra risk factors LDL-C <100 / non-HDL-C <130 / apoB <90 mg/dL (Rec 10.19); PREVENT ≥10% or additional risk factors LDL-C <70 / non-HDL-C <100 mg/dL, with LDL-C <55 / non-HDL-C <85 encouraged (Rec 10.21a).
+- **Diabetes + ASCVD:** LDL-C <55 mg/dL (<1.4 mmol/L) on high-intensity statin, adding ezetimibe or PCSK9 mAb if not reached — **ADA 2027 dropped the required percentage LDL-C reduction** in this group (Rec 10.26).
+- In **T2D on LLT**, consider apoB once LDL-C/non-HDL-C goals are met to guide further intensification (Rec 10.17); recheck lipids every 6–12 months (Rec 10.16).
+- **CAC 0 does not justify deferring LDL-lowering in T2D aged 40–75** (Rec 10.37). See `diabetes-lipid-management-ada-2027`.
+- Source: ADA Standards of Care in Diabetes—2027, Section 10 (doi:10.2337/dc27-S010).
+
+---
+
 ## Related MD2SKILL skills
 
 - `prevent-ascvd-risk-calculator-interpretation` — the risk score that defines the goal category

@@ -128,6 +128,15 @@ Options:
 
 ---
 
+### Diabetes-specific note (ADA 2027)
+
+- ADA 2027 now recommends measuring Lp(a) **at least once** in adults with diabetes for ASCVD risk assessment (Rec 10.18, grade B).
+- ADA cites values >50 mg/dL (>125 nmol/L) as conferring a modest (~1.4-fold) ASCVD risk increase; elevated Lp(a) should prompt **more aggressive LDL-C lowering** and treatment of other CV risk factors, as no Lp(a)-lowering drug has yet shown outcome benefit.
+- Cascade screening is not addressed by ADA. See `diabetes-lipid-management-ada-2027`.
+- Source: ADA Standards of Care in Diabetes—2027, Section 10 (doi:10.2337/dc27-S010).
+
+---
+
 ## Related MD2SKILL skills
 
 - `prevent-ascvd-risk-calculator-interpretation` — Lp(a) feeds into the risk discussion

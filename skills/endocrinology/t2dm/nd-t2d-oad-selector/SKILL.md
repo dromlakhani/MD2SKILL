@@ -184,6 +184,26 @@ Starting dose: **(FBS − 50) ÷ 10 units**
 
 ---
 
+### ADA 2027 alignment
+
+The algorithm above is the author's own and is unchanged. Where ADA Standards of Care 2027 (Section 9) would change practice:
+
+- **Organ protection earlier, irrespective of A1C (Recs 9.5–9.8, Fig. 9.5):** base choice on absolute CV and kidney risk and liver comorbidity. Consider SGLT2i and/or GLP-1 RA–based therapy (GLP-1 RA or tirzepatide) from diagnosis. Combine both early when ASCVD, CKD and HF coexist. Initial combination when A1C is 1.5–2.0% above goal.
+- **Metformin position:** ADA 2027 calls metformin *generally third-line* when there is no other indication beyond glucose lowering. SGLT2i and GLP-1 RA–based agents come first, and metformin is used earlier if those are unsuitable. Step 1 here remains the author's local first-line choice. Metformin eGFR rules: do not start <45; reduce <45; stop <30.
+- **CKD:** semaglutide is an alternative first-line agent (not only when SGLT2i is contraindicated). SGLT2i can be started at eGFR ≥20.
+- **MASLD/MASH (Recs 9.12, 9.13a, 9.13b):** GLP-1 RA preferred (semaglutide strongest). Tirzepatide or pioglitazone can be considered, and **pioglitazone + GLP-1 RA and/or SGLT2i** can be combined in biopsy-proven MASH or high fibrosis risk.
+- **Temporary insulin (Rec 9.20):** insulin for symptoms, A1C >10% or glucose ≥300 mg/dL (≥16.7 mmol/L) may be short-term. Re-optimise as glucose toxicity resolves.
+- **Insulin dose reduction when adding GLP-1 RA–based therapy (Table 9.3):**
+  - A1C <7%: basal −20%, bolus −50%
+  - A1C 7.1–8%: basal −10–20%, bolus −25%
+  - A1C >8%: smaller cuts
+  - See `glp1-insulin-su-dose-reduction`.
+- **CGM broadened (Recs 9.25, 7.18):** CGM is recommended from onset for anyone on insulin or on **any** diabetes therapy.
+- **MNT essential (Rec 9.24).** Never combine DPP-4i with GLP-1 RA–based therapy (Rec 9.18). This matches the warning above.
+- Full ADA 2027 sequence: `t2d-glucose-lowering-selector-ada-2027`.
+
+---
+
 ## Cross-Reference Skills
 
 | Need | Skill |
@@ -201,4 +221,4 @@ Starting dose: **(FBS − 50) ÷ 10 units**
 
 ## Source
 
-Diabetology.co.in Newly Diagnosed T2DM Algorithm (Lakhani O). Evidence base: ADA Standards of Care 2024; EMPA-REG OUTCOME, EMPEROR; DAPA-HF, DAPA-CKD; EMPA-KIDNEY; SUSTAIN-6; FLOW; REWIND; SURPASS 1–5; STEP 1–4; SURMOUNT 1–4.
+Diabetology.co.in Newly Diagnosed T2DM Algorithm (Lakhani O). Evidence base: ADA Standards of Care in Diabetes—2027, Section 9 (Diabetes Care 2027;50(Suppl. 1):S209–S246; doi:10.2337/dc27-S009; Recs 9.5–9.25, Fig. 9.5, Table 9.3) — algorithm originally built on ADA 2024; EMPA-REG OUTCOME, EMPEROR; DAPA-HF, DAPA-CKD; EMPA-KIDNEY; SUSTAIN-6; FLOW; REWIND; SURPASS 1–5; STEP 1–4; SURMOUNT 1–4.

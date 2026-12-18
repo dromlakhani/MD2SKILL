@@ -95,6 +95,15 @@ For reading a FibroScan report in detail, see `fibroscan-report-interpretation`.
 - **F3** (non-cirrhotic) → may be considered on individual risk (FIB-4 > 3.25, LSM > 10 kPa rising, long-standing T2D/obesity, older age, alcohol, smoking)
 - **Cirrhosis** → surveillance programme (6-monthly ultrasound ± AFP)
 
+### ADA 2027 note (where ADA differs from EASL for T2D/prediabetes)
+
+- **Lower trigger in T2D + obesity:** consider second-line testing at **FIB-4 ≥1.0** (not 1.3) to reduce false negatives (Rec 4.23). Second test = **VCTE**, or **ELF if VCTE unavailable**.
+- **FIB-4 ≥2.67:** ADA refers to hepatology/GI **without further testing**. Low risk (<1.3): repeat in **1–2 years**.
+- **VCTE bands (ADA Fig. 4.2):** <8 kPa low risk (retest every 2 years); 8.0–9.9 kPa may need MRE/ELF confirmation; **8–20 kPa = clinically significant fibrosis → start pharmacotherapy** (may stay in non-specialist care); **>20 kPa, or >10 kPa with platelets <150,000/µL → refer**.
+- **ELF bands (ADA):** <9.2 low; **9.2–10.5 → pharmacotherapy**; ≥10.5 high risk of cirrhosis; **≥11.3 → refer** (vs EASL <7.7 / ≥9.8).
+- **Resmetirom (Rec 4.28):** may be considered in T2D with F2–F3 by non-invasive tests. **Response check (Rec 4.29):** after 12 months, LSM fall ≥25% or MRE fall ≥20% suggests response; stop resmetirom after 1 year if no benefit; consider other therapy for suboptimal response or intolerance.
+- Full ADA pathway: `t2d-masld-mash-management-ada-2027`. Source: ADA Standards of Care in Diabetes—2027, Section 4 (doi:10.2337/dc27-S004), Recs 4.23, 4.24, 4.28, 4.29; Fig. 4.2.
+
 ---
 
 ## Step 6 — Screen comorbidities at diagnosis (all MASLD patients)

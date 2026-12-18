@@ -103,6 +103,39 @@ Total time at room temperature (including in use) **must not exceed 12 weeks**. 
 
 ---
 
+## ADA 2027 note (Standards of Care, Section 9)
+
+**Who it suits**
+- ADA now covers once-weekly basal insulins (icodec, efsitora) and lists them as a basal start option in Fig. 9.6.
+- Suitable for **insulin-naive T2D**.
+- Also an alternative to daily basal for people on **basal-only or basal-bolus** regimens.
+- Main advantage: fewer injections.
+
+**Who it may not suit**
+- People with **frequent or unpredictable hypoglycaemia**.
+- People who **eat inconsistently**.
+- People whose insulin needs are **changing fast** (acute illness, hospital admission).
+- Reason: the long half-life (icodec ~8 days, efsitora ~17 days) limits rapid correction of dosing errors or lows. Choose patients carefully.
+- Not FDA-approved for **type 1 diabetes** because of hypoglycaemia concerns.
+
+**Titration ADA describes for icodec**
+- Fasting goal **80–130 mg/dL (4.4–7.2 mmol/L)**, reviewed weekly.
+- Above goal: **+20 units/week**.
+- Below 80 mg/dL (<4.4 mmol/L): **−20 units/week**.
+- In goal range: no change.
+- The dosing day can move by up to 3 days, as long as ≥4 days separate doses.
+
+**Basal-bolus switch**
+- Keep the bolus at the previous dose.
+- Hold it largely steady for about **8 weeks**, changing it only for safety.
+
+**Secretagogues**
+- ADA says to **discontinue** sulfonylureas and meglitinides when starting icodec. This is stricter than the "stop or halve" trial practice in Step 2.
+
+Source: ADA Standards of Care in Diabetes—2027, Section 9, Diabetes Care 2027;50(Suppl. 1):S209–S246, doi:10.2337/dc27-S009 (Basal Insulin (Weekly) narrative; Fig. 9.6).
+
+---
+
 ## Guardrails
 
 - **Type 2 adults only** on the US label

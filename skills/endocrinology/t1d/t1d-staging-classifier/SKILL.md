@@ -84,8 +84,24 @@ Once stage is assigned, the management pathway is:
 | **Stage 1** | **Enrol in early-stage T1D monitoring program** (education, glucose monitoring, psychological support, DKA prevention). No disease-modifying therapy yet |
 | **Stage 2** (2a or 2b) | Enrol in monitoring program AND **evaluate teplizumab eligibility** — Stage 2 is the approved indication in FDA, EMA, MHRA, Health Canada |
 | **Stage 3a** (asymptomatic) | May not need insulin immediately; some evidence supports observation with close monitoring, others start insulin. Individual decision |
-| **Stage 3b** (symptomatic) | **Insulin therapy required** — standard T1D management. Assess for DKA at presentation |
+| **Stage 3b** (symptomatic) | **Insulin therapy required** — standard T1D management. Assess for DKA at presentation. Ages 8–17 within 8 weeks of diagnosis: discuss β-cell preservation (ADA 2027 note) |
 | **Stage 4** | Standard long-term T1D management (glucose monitoring, complication surveillance, comorbidity management) |
+
+---
+
+### ADA 2027 note
+
+Where the ADA Standards of Care in Diabetes—2027 differ from or add to the staging above:
+
+- **Stage 2 glycaemic criteria (Table 2.4):** ADA uses IFG **100–125 mg/dL (5.6–6.9 mmol/L)**, IGT **140–199 mg/dL (7.8–11.0 mmol/L)**, A1C **5.7–6.4% (39–47 mmol/mol)**, **or a ≥10% rise in A1C**. ADA does not subdivide into 2a/2b; trials have also used a 30-, 60- or 90-min OGTT value ≥200 mg/dL (≥11.1 mmol/L).
+- **CGM signal (Section 3):** >10% of time >140 mg/dL (>7.8 mmol/L) should prompt a **confirmatory OGTT** and DKA-symptom counselling; OGTT remains the reference standard for metabolic staging.
+- **Any positive autoantibody (Rec 2.8a, B):** evaluate promptly for stage 3 (A1C, urinalysis and/or plasma glucose) — even before confirmation is complete.
+- **Single confirmed IA-2A (Rec 2.9, B):** monitor as for multiple autoantibodies (IA-2A is an independent progression risk). Other single confirmed autoantibodies: repeat testing **every 6 months to 3 years** depending on age (E).
+- **Stage 2 action (Rec 3.16):** teplizumab per ADA is approved for stage 2 from **age ≥1 year**; consider other β-cell-preserving therapy, preferably within a trial.
+- **New-onset stage 3 (Rec 14.26, B — new):** for children/adolescents, discuss β-cell preservation; US accelerated approval of teplizumab covers ages **8–17** diagnosed **within the previous 8 weeks**. Do not let the stage 3 label end the disease-modifying conversation in this group.
+- **Adults with diagnosed diabetes and uncertain type:** use the revised **Fig. 2.1** pathway (GADA first, then IA-2A/ZnT8A; C-peptide when antibodies are negative or single low-titre) — see `t1d-islet-autoantibody-screening-confirmation` ADA 2027 note.
+
+Source: ADA Standards of Care in Diabetes—2027, Section 2 (doi:10.2337/dc27-S002) Recs 2.8a, 2.9, Table 2.4, Fig. 2.1; Section 3 (doi:10.2337/dc27-S003) Rec 3.16; Section 14 (doi:10.2337/dc27-S014) Rec 14.26.
 
 ---
 

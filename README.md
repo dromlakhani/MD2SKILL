@@ -9,7 +9,7 @@
 An open-source library of clinical decision support skills built from published medical guidelines. Each skill is a structured, step-by-step prompt that turns any AI assistant into a bedside clinical tool.
 
 <p align="center">
-  <strong>916 skills</strong> · <strong>11 specialties</strong> · grounded in published guidelines · MIT licensed
+  <strong>940 skills</strong> · <strong>12 specialties</strong> · grounded in published guidelines · MIT licensed
 </p>
 
 ---
@@ -118,36 +118,40 @@ Use this when native Skills aren't available on your account, or for a single al
 
 ## Skills Library
 
-916 skills across 11 specialties. The tables below show coverage by sub-specialty — click any folder link to browse the skills inside.
+940 skills across 12 specialties. The tables below show coverage by sub-specialty — click any folder link to browse the skills inside.
 
-### 🩺 Endocrinology — 842 skills
+### 🩺 Endocrinology — 865 skills
 
 | Sub-specialty | Skills | Scope |
 |---|---:|---|
 | [Pituitary & Acromegaly](skills/endocrinology/pituitary/) | 98 | Acromegaly diagnosis & management (SRL/pegvisomant/surgery/RT), central diabetes insipidus (DDAVP protocols), central hypothyroidism (LT4 dosing, TSH targets), pituitary apoplexy, prolactinoma, GH deficiency testing & replacement, hypopituitarism workup, LH/FSH/ACTH/TSH deficiency (ES 2025 guidelines) |
 | [Adrenal](skills/endocrinology/adrenal/) | 115 | ES-PA (ARR screening, AVS, MRA selection), JES-PA (confirmatory tests, pregnancy), ESA-PA (18-oxo/18-OHB interpretation, GRA management), ENDA primary adrenal insufficiency (glucocorticoid/mineralocorticoid dosing, sick-day rules, crisis management), ATA secondary AI (stress dosing, HPA axis recovery) |
 | [Phaeochromocytoma & PPGL](skills/endocrinology/phaeochromocytoma/) | 70 | Full ATA-PPGL + JES-PPGL set — screening, biochemistry, imaging modality selection (123I-MIBG / 68Ga-DOTATATE / 18F-FDG-PET), genetic testing, GAPP/COPPS/PASS metastasis risk scoring, surgical approach, perioperative alpha-blockade, pregnancy, metastatic treatment, radionuclide therapy |
-| [Hypogonadism, FHA & Hirsutism](skills/endocrinology/hypogonadism/) | 128 | Functional hypothalamic amenorrhea (ES 2023 — energy rebalancing, BMD, fertility, HRT options), hirsutism/PCOS (ES 2018 — androgen testing, pharmacotherapy, cosmetic options), testosterone therapy in women (diagnosis, indications, monitoring, cessation); male hypogonadism & testosterone therapy (ICSM 2025 — diagnosis confirmation, assay selection, indications, contraindications, prostate/haematocrit monitoring, fertility preservation, shared decision-making) |
-| [Inpatient Diabetes & GCIH](skills/endocrinology/inpatient-diabetes/) | 70 | Basal/correctional/premeal insulin protocols, GCIH classification & titration, perioperative BG targets, inpatient CGM, DPP-4i use, glucagon, carb counting, structured education (ES 2022 inpatient hyperglycemia) |
-| [Diabetes Technology](skills/endocrinology/diabetes-technology/) | 58 | CGM initiation, continuation & discontinuation (inpatient & outpatient), rtCGM vs SMBG, CSII candidacy, training & assessment protocols, pump hospital policies, insulin bolus calculator, DKA prevention, hypoglycemia management (ES/ADA 2023) |
+| [Hypogonadism, FHA & Hirsutism](skills/endocrinology/hypogonadism/) | 129 | Functional hypothalamic amenorrhea (ES 2023 — energy rebalancing, BMD, fertility, HRT options), hirsutism/PCOS (ES 2018 — androgen testing, pharmacotherapy, cosmetic options), testosterone therapy in women (diagnosis, indications, monitoring, cessation); male hypogonadism & testosterone therapy (ICSM 2025 — diagnosis confirmation, assay selection, indications, contraindications, prostate/haematocrit monitoring, fertility preservation, shared decision-making) |
+| [Inpatient Diabetes & GCIH](skills/endocrinology/inpatient-diabetes/) | 71 | Basal/correctional/premeal insulin protocols, GCIH classification & titration, perioperative BG targets, inpatient CGM, DPP-4i use, glucagon, carb counting, structured education (ES 2022 inpatient hyperglycemia) |
+| [Diabetes Technology](skills/endocrinology/diabetes-technology/) | 59 | CGM initiation, continuation & discontinuation (inpatient & outpatient), rtCGM vs SMBG, CSII candidacy, training & assessment protocols, pump hospital policies, insulin bolus calculator, DKA prevention, hypoglycemia management (ES/ADA 2023) |
 | [Lipidology](skills/endocrinology/lipidology/) | 52 | Statin/non-statin selection, ASCVD risk, lipoprotein(a), TG management, lipid monitoring, familial dyslipidaemia, special populations |
 | [Cushing Syndrome](skills/endocrinology/cushing/) | 45 | ES 2024 — diagnosis (UFC, LNSC, DST), TSS vs alternative surgery, pituitary-directed medical therapy, steroidogenesis inhibitors, bilateral adrenalectomy, postoperative cortisol management, recurrence surveillance, comorbidity treatment |
-| [Preventive Care](skills/endocrinology/preventive-care/) | 29 | ADA vaccination, vitamin D screening (who NOT to test), supplementation thresholds by age/risk group, daily vs intermittent dosing |
+| [Preventive Care](skills/endocrinology/preventive-care/) | 31 | ADA vaccination, vitamin D screening (who NOT to test), supplementation thresholds by age/risk group, daily vs intermittent dosing |
 | [Pediatric Obesity](skills/endocrinology/pediatric-obesity/) | 34 | CMAJ 2025 set + ESO 2025 — BMI classification, comorbidity triggers, pharmacotherapy initiation & discontinuation, bariatric eligibility, lipid/glucose/BP interpretation by age, healthy eating & activity |
-| [Metabolic Bone (Paget's Disease)](skills/endocrinology/metabolic-bone/) | 23 | Diagnostic workup, treatment indication, bisphosphonate selection & monitoring, complications; glucocorticoid & LT4 overreplacement fracture risk |
-| [Obesity](skills/endocrinology/obesity/) | 23 | Pharmacotherapy eligibility, dose escalation, 5% efficacy threshold, off-label prescribing, antihypertensive & antihistamine & AED/antidepressant/antipsychotic weight-conscious selection, shared decision-making tools |
+| [Metabolic Bone (Paget's Disease)](skills/endocrinology/metabolic-bone/) | 24 | Diagnostic workup, treatment indication, bisphosphonate selection & monitoring, complications; glucocorticoid & LT4 overreplacement fracture risk |
+| [Obesity](skills/endocrinology/obesity/) | 24 | Pharmacotherapy eligibility, dose escalation, 5% efficacy threshold, off-label prescribing, antihypertensive & antihistamine & AED/antidepressant/antipsychotic weight-conscious selection, shared decision-making tools |
 | [Calcium Disorders](skills/endocrinology/calcium-disorders/) | 25 | Hypercalcemia severity, diagnostic algorithm, malignancy workup, medication-induced screen; ES HCM protocol (IV fluids, bisphosphonate/denosumab/calcimimetic selection, renal dose adjustment, parathyroid carcinoma) |
 | [Gender Medicine](skills/endocrinology/gender-medicine/) | 26 | ES 2017 gender-affirming hormone therapy — eligibility criteria, pubertal suppression, sex-hormone induction, surgery readiness, CVD & bone & cancer surveillance, fertility counselling |
 | [GLP-1 Receptor Agonists](skills/endocrinology/glp1-receptor-agonists/) | 17 | Candidacy, dose escalation, GI AE management, perioperative aspiration, ocular safety (NAION, DR), prescribing guides (Mounjaro, Wegovy, Noveltreat) |
-| [Diabetes in Pregnancy](skills/endocrinology/diabetes-in-pregnancy/) | 10 | Pre-existing diabetes management in pregnancy (PDM) |
+| [Diabetes in Pregnancy](skills/endocrinology/diabetes-in-pregnancy/) | 12 | Pre-existing diabetes management in pregnancy (PDM) |
 | [Thyroid Cancer](skills/endocrinology/thyroid-cancer/) | 4 | ATA DTC initial risk stratification, dynamic risk reclassification, Bethesda cytology management, RAI decision |
 | [Thyroid Nodule](skills/endocrinology/thyroid-nodule/) | 3 | EU-TIRADS classifier, ATA FNA decision, palpable nodule ultrasound |
-| [T2DM](skills/endocrinology/t2dm/) | 1 | HbA1c targets & intensification (NICE NG28 2026) |
+| [T2DM](skills/endocrinology/t2dm/) | 3 | HbA1c targets & intensification (NICE NG28 2026) |
 | [T2DM — HbA1c Target & Intensification](skills/endocrinology/t2dm-hba1c-target-and-intensification/) | 1 | Individualised HbA1c target-setting and intensification triggers for adults with T2DM (NICE NG28 2026) |
 | [T2DM — Comorbidity Medicine Selector](skills/endocrinology/t2dm-comorbidity-medicine-selector/) | 1 | Comorbidity-stratified glucose-lowering medicine selection for T2DM — six clinical profiles (NICE NG28 2026) |
 | [Weekly Insulin](skills/endocrinology/weekly-insulin/) | 3 | Awiqli (insulin icodec) prescribing guide, switching from daily basal, hypoglycaemia & safety |
 | [Pancreatic Exocrine Insufficiency](skills/endocrinology/pancreatic-exocrine-insufficiency/) | 2 | Diabetes therapy adjustment when starting PERT, PERT start & titration in diabetes (Indian expert consensus 2026) |
-| [Type 1 Diabetes](skills/endocrinology/t1d/) | 4 | Islet autoantibody screening & confirmation, staging classifier (At Risk → Stage 4), progression risk & monitoring frequency, teplizumab eligibility & 14-day course (Hussain et al 2026, IDF Europe consensus) |
+| [Type 1 Diabetes](skills/endocrinology/t1d/) | 5 | Islet autoantibody screening & confirmation, staging classifier (At Risk → Stage 4), progression risk & monitoring frequency, teplizumab eligibility & 14-day course (Hussain et al 2026, IDF Europe consensus) |
+| [Diabetes Cardiorenal](skills/endocrinology/diabetes-cardiorenal/) | 4 | ADA 2027 — hypertension management, CKD screening & treatment, heart failure screening (PREVENT-HF), lipid management in diabetes |
+| [Diabetes Complications](skills/endocrinology/diabetes-complications/) | 3 | ADA 2027 — retinopathy screening & referral, foot risk & care (IWGDF), neuropathy screening & pain management |
+| [Diabetes Diagnosis](skills/endocrinology/diabetes-diagnosis/) | 3 | ADA 2027 — malnutrition-related (type 5) diabetes recognition, drug-induced diabetes screening, A1C reliability & GMI alternatives |
+| [Older Adults](skills/endocrinology/older-adults/) | 1 | ADA 2027 — diabetes care transitions (hospital → rehab → LTC → home), health-status-based goals, simplification/deintensification |
 
 ### 🧒 Pediatric Endocrinology — 31 skills
 
@@ -219,9 +223,15 @@ Use this when native Skills aren't available on your account, or for a single al
 |---|---:|---|
 | [Urology](skills/urology/) | 2 | Mirago (mirabegron) prescribing guide; premature ejaculation diagnosis & treatment (EAU 2026 — dapoxetine, off-label SSRIs, PDE5i) |
 
+### 🫘 Nephrology — 1 skill
+
+| Sub-specialty | Skills | Scope |
+|---|---:|---|
+| [Diabetic Kidney Disease](skills/nephrology/diabetic-kidney-disease/) | 1 | ADA 2027 — CKD screening, staging & treatment in diabetes (SGLT2i, finerenone, RAS blockade, nephrology referral) |
+
 ---
 
-> 🫘 **Nephrology** · 🫁 **Respiratory** · 🦴 **Rheumatology** — coming soon. Contributions welcome.
+> 🫁 **Respiratory** · 🦴 **Rheumatology** — coming soon. Contributions welcome.
 
 ---
 
@@ -240,8 +250,7 @@ MD2SKILL/
 │   ├── chatgpt-custom-gpt-setup.md                  ← How to use skills in ChatGPT
 │   └── chatgpt-master-system-prompt.md              ← Multi-skill GPT master prompt with citation rules
 └── skills/
-    ├── _inbox/
-    │   └── anc-visit-checklist/                     (1)  ← awaiting classification
+    ├── _inbox/                                      (0)
     ├── cardiology/
     │   ├── hypertension/                            (8)
     │   ├── inherited-cvd-genetics/                  (1)
@@ -250,22 +259,26 @@ MD2SKILL/
     │   ├── adrenal/                                 (115)
     │   ├── calcium-disorders/                       (25)
     │   ├── cushing/                                 (45)
-    │   ├── diabetes-in-pregnancy/                   (10)
-    │   ├── diabetes-technology/                     (58)
+    │   ├── diabetes-cardiorenal/                    (4)
+    │   ├── diabetes-complications/                  (3)
+    │   ├── diabetes-diagnosis/                      (3)
+    │   ├── diabetes-in-pregnancy/                   (12)
+    │   ├── diabetes-technology/                     (59)
     │   ├── gender-medicine/                         (26)
     │   ├── glp1-receptor-agonists/                  (17)
-    │   ├── hypogonadism/                            (128)
-    │   ├── inpatient-diabetes/                      (70)
+    │   ├── hypogonadism/                            (129)
+    │   ├── inpatient-diabetes/                      (71)
     │   ├── lipidology/                              (52)
-    │   ├── metabolic-bone/                          (23)
-    │   ├── obesity/                                 (23)
+    │   ├── metabolic-bone/                          (24)
+    │   ├── obesity/                                 (24)
+    │   ├── older-adults/                            (1)
     │   ├── pancreatic-exocrine-insufficiency/       (2)
     │   ├── pediatric-obesity/                       (34)
     │   ├── phaeochromocytoma/                       (70)
     │   ├── pituitary/                               (98)
-    │   ├── preventive-care/                         (29)
-    │   ├── t1d/                                     (4)
-    │   ├── t2dm/                                    (1)
+    │   ├── preventive-care/                         (31)
+    │   ├── t1d/                                     (5)
+    │   ├── t2dm/                                    (3)
     │   ├── t2dm-comorbidity-medicine-selector/      (1)
     │   ├── t2dm-hba1c-target-and-intensification/   (1)
     │   ├── thyroid-cancer/                          (4)
@@ -281,6 +294,7 @@ MD2SKILL/
     │   └── nhs-genomic-test-finder/                 (1)
     ├── haematology/multiple-myeloma/                (3)
     ├── infectious-disease/diabetic-foot/            (2)
+    ├── nephrology/diabetic-kidney-disease/          (1)
     ├── neurology/vestibular/                        (4)
     ├── pediatric-endocrinology/
     │   ├── cah/                                     (4)
